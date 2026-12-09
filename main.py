@@ -17,6 +17,8 @@ fast, inside one short sentence.
 
 Deterministic: the same bytes on every run, as the harness requires
 (byte-identical runs) and the gate requires 1-140 UTF-8 characters.
+Verified locally: the line is 111 characters, one sentence, and the
+program's two runs write byte-identical /output/entry.txt files.
 Stdlib only, no network, no environment secrets, no input data.
 """
 
